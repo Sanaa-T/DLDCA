@@ -1,0 +1,5 @@
+register name : old value (hexadecimal) : new value (hexadecimal)
+rax           :             0x1         :       0x6   
+rcx           :             0x0         :       0x40101b  
+r11           :             0x0         :       0x302  
+rip           :             0x401019    :       0x40101b                 
